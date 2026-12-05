@@ -6,8 +6,8 @@ A private shared memory album for couples: save moments together, choose what st
 
 ## Live demo
 
-- Web: _coming soon (Vercel)_
-- API health: _coming soon (Railway)_ `/health`
+- Web: https://relationship-memory-taupe.vercel.app
+- API health: https://relationship-memory-production.up.railway.app/health
 
 Demo accounts (shared space "Alice & Bob"; the password is shared on request, not committed):
 
