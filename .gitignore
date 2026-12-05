@@ -6,4 +6,4 @@ dist
 !.env.example
 coverage
 .DS_Store
-supabase/.temp
+supabase/.tempsupabase/snippets
